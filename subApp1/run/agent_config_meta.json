@@ -1,0 +1,320 @@
+{
+  "keys": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+  "io": {
+    "init": {
+      "cors": {
+        "origin": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+        "credentials": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+      },
+      "transports": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+    },
+    "namespace": {
+      "/": {
+        "connectionMiddleware": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+        "packetMiddleware": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+      }
+    }
+  },
+  "view": {
+    "defaultViewEngine": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+    "mapping": {
+      ".html": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+    },
+    "root": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-view\\config\\config.default.js",
+    "cache": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-view\\config\\config.local.js",
+    "defaultExtension": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-view\\config\\config.default.js"
+  },
+  "mysql": {
+    "app": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+    "client": {
+      "host": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+      "port": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+      "user": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+      "password": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+      "database": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+    }
+  },
+  "security": {
+    "domainWhiteList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+    "protocolWhiteList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+    "defaultMiddleware": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+    "csrf": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "type": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "ignoreJSON": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "useSession": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "sessionName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "headerName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "bodyName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "queryName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "rotateWhenInvalid": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "supportedRequests": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "refererWhiteList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieOptions": {
+        "signed": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+      }
+    },
+    "xframe": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "hsts": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.local.js",
+      "maxAge": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "includeSubdomains": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "dta": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "methodnoallow": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "noopen": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "nosniff": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "referrerPolicy": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "xssProtection": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "csp": {
+      "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "policy": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "ssrf": {
+      "ipBlackList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "ipExceptionList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "hostnameExceptionList": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js",
+      "checkAddress": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+    }
+  },
+  "cors": {
+    "origin": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+    "allowMethods": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js",
+    "credentials": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\config\\config.default.js"
+  },
+  "session": {
+    "maxAge": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-session\\config\\config.default.js",
+    "key": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-session\\config\\config.default.js",
+    "httpOnly": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-session\\config\\config.default.js",
+    "encrypt": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-session\\config\\config.default.js",
+    "logValue": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-session\\config\\config.default.js"
+  },
+  "helper": {
+    "shtml": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-security\\config\\config.default.js"
+  },
+  "jsonp": {
+    "limit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "callback": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "csrf": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-jsonp\\config\\config.default.js"
+  },
+  "onerror": {
+    "errorPageUrl": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-onerror\\config\\config.default.js",
+    "appErrorFilter": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-onerror\\config\\config.default.js",
+    "templatePath": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-onerror\\config\\config.default.js"
+  },
+  "i18n": {
+    "defaultLocale": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js",
+    "dirs": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js",
+    "queryField": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieField": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieDomain": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieMaxAge": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-i18n\\config\\config.default.js"
+  },
+  "watcher": {
+    "type": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-watcher\\config\\config.local.js",
+    "eventSources": {
+      "default": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-watcher\\config\\config.default.js",
+      "development": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-watcher\\config\\config.default.js"
+    }
+  },
+  "customLogger": {
+    "scheduleLogger": {
+      "consoleLevel": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-schedule\\config\\config.default.js",
+      "file": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-schedule\\config\\config.default.js"
+    }
+  },
+  "schedule": {
+    "directory": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-schedule\\config\\config.default.js"
+  },
+  "multipart": {
+    "mode": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "autoFields": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultCharset": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultParamCharset": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldNameSize": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldSize": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fields": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileSize": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "files": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileExtensions": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "whitelist": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "allowArrayField": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "tmpdir": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+    "cleanSchedule": {
+      "cron": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js",
+      "disable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-multipart\\config\\config.default.js"
+    }
+  },
+  "development": {
+    "watchDirs": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js",
+    "ignoreDirs": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js",
+    "fastReady": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js",
+    "reloadOnDebug": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideDefault": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideIgnore": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-development\\config\\config.default.js"
+  },
+  "logrotator": {
+    "filesRotateByHour": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "hourDelimiter": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "filesRotateBySize": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFileSize": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFiles": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "rotateDuration": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxDays": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-logrotator\\config\\config.default.js"
+  },
+  "static": {
+    "prefix": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js",
+    "dir": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js",
+    "dynamic": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js",
+    "preload": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js",
+    "buffer": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js",
+    "maxFiles": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\egg-static\\config\\config.default.js"
+  },
+  "env": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "name": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "cookies": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "proxy": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "maxIpsCount": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "maxProxyCount": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "protocolHeaders": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "ipHeaders": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "hostHeaders": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "pkg": {
+    "name": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "version": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "description": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "main": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "scripts": {
+      "test": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "dev": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "start": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "keywords": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "author": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "license": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "dependencies": {
+      "egg": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "egg-socket.io": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "mysql": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "socket.io": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "devDependencies": {
+      "egg-bin": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "baseDir": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "HOME": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "rundir": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "dump": {
+    "ignore": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "timing": {
+      "slowBootActionMinDuration": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "confusedConfigurations": {
+    "bodyparser": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "notFound": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "sitefile": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "middlewares": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "httpClient": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "notfound": {
+    "pageUrl": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "siteFile": {
+    "/favicon.ico": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "cacheControl": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "bodyParser": {
+    "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "formLimit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "jsonLimit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "textLimit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "strict": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "queryString": {
+      "arrayLimit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "depth": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "parameterLimit": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "onerror": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "logger": {
+    "dir": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "env": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "level": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "consoleLevel": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "disableConsoleAfterReady": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "outputJSON": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "buffer": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "appLogName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "coreLogName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "agentLogName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "errorLogName": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "coreLogger": {
+      "consoleLevel": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.local.js"
+    },
+    "allowDebugAtProd": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "enablePerformanceTimer": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "enableFastContextLogger": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "httpclient": {
+    "enableDNSCache": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheLookupInterval": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheMaxLength": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "request": {
+      "timeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpAgent": {
+      "keepAlive": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpsAgent": {
+      "keepAlive": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    },
+    "useHttpClientNext": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "meta": {
+    "enable": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "logging": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "coreMiddleware": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "workerStartTimeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "serverTimeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+  "cluster": {
+    "listen": {
+      "path": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "port": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+      "hostname": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "clusterClient": {
+    "maxWaitTime": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js",
+    "responseTimeout": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+  },
+  "onClientError": "D:\\VScode\\All\\我的前端项目\\面试项目\\uniapp\\subApp1\\node_modules\\.pnpm\\egg@3.34.0\\node_modules\\egg\\config\\config.default.js"
+}

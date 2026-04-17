@@ -1,0 +1,23 @@
+{
+  "name": "server-rewritebyegg",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "egg-bin dev --sticky",
+    "start": "egg-scripts start --sticky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "egg": "^3.34.0",
+    "egg-socket.io": "^4.1.6",
+    "mysql": "^2.18.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "egg-bin": "^6.13.0"
+  }
+}
